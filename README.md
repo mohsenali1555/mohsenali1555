@@ -45,7 +45,7 @@
 ## 🚀 Featured Projects
 
 ### 1. **Portfolio Website**  
-A modern portfolio with animations and responsive design.
+Modern portfolio with animations and responsive design.
 
 <img width="100" height="80" alt="PORTFOLIO" src="https://github.com/user-attachments/assets/03034399-1ec9-4d75-874e-4a675596e77e" />
 
