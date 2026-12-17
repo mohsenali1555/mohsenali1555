@@ -62,10 +62,10 @@ Full-stack e-commerce app with cart and payment integration
 
 ## 📊 GitHub Stats
 
-| ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=syedtayefali369&layout=compact&theme=tokyonight) | [![GitHub Streak](https://streak-stats.demolab.com/?user=syedtayefali369)](https://git.io/streak-stats) |
+| ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=mohsenali1555&layout=compact&theme=tokyonight) | [![GitHub Streak](https://streak-stats.demolab.com/?user=mohsenali1555)](https://git.io/streak-stats) |
 |-----------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------|
 
-[![Tayef GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=syedtayefali369&theme=github-compact&bg_color=000000&line=009A22&point=98FB98&color=00FF2B&title_color=00FF2B&area=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
+[![Ali GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=mohsenali1555&theme=github-compact&bg_color=000000&line=009A22&point=98FB98&color=00FF2B&title_color=00FF2B&area=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
 
 ---
 
