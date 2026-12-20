@@ -42,30 +42,10 @@
 
 ---
 
-## 🚀 Featured Projects
-
-### 1. **Portfolio Website**  
-Modern portfolio with animations and responsive design.
-
-<img width="100" height="80" alt="PORTFOLIO" src="https://github.com/user-attachments/assets/03034399-1ec9-4d75-874e-4a675596e77e" />
-
- 🛑[**Live**](https://syedtayefali369.github.io/-Portfolio-11.11/) 
-
-### 2. **E-Commerce Platform**   
-Full-stack e-commerce app with cart and payment integration  
-
-<img width="100" height="80" alt="e-com" src="https://github.com/user-attachments/assets/11e43dcd-1350-4ace-ad70-7abfe3a6217a" />
-
-🛑[**Live**](https://e-commerce-website-github-io-five.vercel.app/)
-
----
-
 ## 📊 GitHub Stats
 
 | ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=mohsenali1555&layout=compact&theme=tokyonight) | [![GitHub Streak](https://streak-stats.demolab.com/?user=mohsenali1555)](https://git.io/streak-stats) |
 |-----------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------|
-
-[![Ali GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=mohsenali1555&theme=github-compact&bg_color=000000&line=009A22&point=98FB98&color=00FF2B&title_color=00FF2B&area=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
 
 ---
 
