@@ -11,7 +11,7 @@
 - ⚡ I build full-stack Optimized SEO & Proffesional Websites
 ```
  
-<img width="150" height="70" alt="PORTFOLIO png-Photoroom" src="https://github.com/user-attachments/assets/ac140b40-8fcc-433d-b3fb-a237e6502827" />
+<img width="150" height="50" alt="PORTFOLIO png-Photoroom" src="https://github.com/user-attachments/assets/ac140b40-8fcc-433d-b3fb-a237e6502827" />
 
 
 ![line gif](https://github.com/user-attachments/assets/369c567f-f9c2-4a8b-b265-eef2837d0b65)
